@@ -1,0 +1,12 @@
+node_modules/
+.pnpm-store/
+.next/
+.env*
+!.env.example
+signing/
+sdk/
+*.zip
+*.jks
+*.keystore
+*.tsbuildinfo
+android/**/build*/

@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .perspective-1000 {
+    perspective: 1000px;
+  }
+
+  .preserve-3d {
+    transform-style: preserve-3d;
+  }
+
+  .backface-hidden {
+    backface-visibility: hidden;
+  }
+
+  .rotate-y-180 {
+    transform: rotateY(180deg);
+  }
+}
+
+@keyframes shake-horizontal {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  20%,
+  60% {
+    transform: translateX(-6px);
+  }
+  40%,
+  80% {
+    transform: translateX(6px);
+  }
+}
+
+@keyframes pop-scale {
+  0% {
+    transform: scale(0.92);
+    opacity: 0.7;
+  }
+  50% {
+    transform: scale(1.06);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.animate-shake {
+  animation: shake-horizontal 0.35s ease-in-out;
+}
+
+.animate-pop {
+  animation: pop-scale 0.28s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* The native Android WebView client adds this class to <html>, so the APK
+   download promotion can be hidden when the user is already inside the app. */
+.tiloyun-android [data-apk-promo] {
+  display: none !important;
+}
+
+.kyrgyz-pattern-bg {
+  background-image: radial-gradient(
+      circle at 18% 20%,
+      rgba(225, 29, 72, 0.08) 0%,
+      transparent 42%
+    ),
+    radial-gradient(
+      circle at 84% 12%,
+      rgba(79, 70, 229, 0.09) 0%,
+      transparent 45%
+    ),
+    radial-gradient(
+      circle at 50% 90%,
+      rgba(245, 158, 11, 0.07) 0%,
+      transparent 48%
+    );
+}

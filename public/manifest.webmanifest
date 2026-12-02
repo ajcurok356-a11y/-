@@ -1,0 +1,27 @@
+{
+  "name": "ТилОюн — Кыргызча & English",
+  "short_name": "ТилОюн",
+  "description": "Игровая платформа для студентов: изучение кыргызского и английского языков через блиц-игры, мемори, конструктор фраз и босс-дуэли.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f172a",
+  "theme_color": "#4f46e5",
+  "lang": "ru",
+  "categories": ["education", "games"],
+  "icons": [
+    {
+      "src": "/app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
